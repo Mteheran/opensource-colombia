@@ -9,7 +9,7 @@
 [![All Contributors](https://img.shields.io/github/all-contributors/Mteheran/opensource-colombia?color=ee8449&style=flat-square)](#-contribuidores)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-> 📊 **Totales:** 59 proyectos · 8 categorías
+> 📊 **Totales:** 60 proyectos · 8 categorías
 
 Una muestra del talento colombiano en tecnología, programación y datos abiertos. Todos los proyectos son:
 
@@ -326,6 +326,11 @@ Allí puedes buscar proyectos, filtrar por categoría y descubrir el talento col
 - **Descripción:** Extensión para Chrome y Brave que oculta feeds de redes sociales, descarga videos y muestra estadísticas de Instagram.
 - **Categoría:** Extensiones Chrome / Productividad
 - **Creador:** Juan Herrera
+
+### 🔹 [nido](https://github.com/DavidDaza2906/nido)
+- **Descripción:** Explorador de archivos para Wayland escrito en Rust, pensado para optimizar memoria y ser totalmente personalizable, con plugins en Lua.
+- **Categoría:** Utilidad de escritorio / Linux (Wayland)
+- **Creador:** David Daza
 
 ---
 
