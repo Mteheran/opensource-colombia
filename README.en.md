@@ -9,7 +9,7 @@
 [![All Contributors](https://img.shields.io/github/all-contributors/Mteheran/opensource-colombia?color=ee8449&style=flat-square)](#-contributors)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-> 📊 **Totals:** 59 projects · 8 categories
+> 📊 **Totals:** 60 projects · 8 categories
 
 A showcase of Colombian talent in technology, programming and open data. All projects are:
 
@@ -326,6 +326,11 @@ There you can search projects, filter by category and discover Colombian open so
 - **Description:** Chrome and Brave extension that hides social media feeds, downloads videos and shows Instagram stats.
 - **Category:** Chrome Extensions / Productivity
 - **Creator:** Juan Herrera
+
+### 🔹 [nido](https://github.com/DavidDaza2906/nido)
+- **Description:** Wayland file manager written in Rust, designed to optimize memory and be fully customizable, with Lua plugins.
+- **Category:** Desktop utility / Linux (Wayland)
+- **Creator:** David Daza
 
 ---
 

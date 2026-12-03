@@ -755,6 +755,18 @@ window.CATEGORIES = {
       },
     },
     {
+      name: "nido",
+      url: "https://github.com/DavidDaza2906/nido",
+      category: "extensions",
+      creator: "David Daza",
+      tags: ["Rust", "Wayland", "Lua"],
+      description: {
+        es: "Explorador de archivos para Wayland escrito en Rust, pensado para optimizar memoria y ser totalmente personalizable, con plugins en Lua.",
+        en: "Wayland file manager written in Rust, designed to optimize memory and be fully customizable, with Lua plugins.",
+        pt: "Gerenciador de arquivos para Wayland escrito em Rust, pensado para otimizar memória e ser totalmente personalizável, com plugins em Lua.",
+      },
+    },
+    {
       name: "colombia-open",
       url: "https://github.com/davidcasr/colombia-open",
       category: "libraries",
