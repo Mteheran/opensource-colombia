@@ -9,7 +9,7 @@
 [![All Contributors](https://img.shields.io/github/all-contributors/Mteheran/opensource-colombia?color=ee8449&style=flat-square)](#-contributors)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-> 📊 **Totals:** 59 projects · 8 categories
+> 📊 **Totals:** 60 projects · 8 categories
 
 A showcase of Colombian talent in technology, programming and open data. All projects are:
 
@@ -335,6 +335,11 @@ There you can search projects, filter by category and discover Colombian open so
 - **Description:** Commercial cloud deployment platform created by the FastAPI team to take Python applications to production with a single command. **It is not an open source project**, but it is the main sponsor of FastAPI and the team's other open source projects, funding their development and maintenance.
 - **Category:** Cloud / Deployment platform (PaaS) — Commercial
 - **Creator:** Sebastián Ramírez and the FastAPI team
+
+### 🔹 [LicitUp](https://licitup.co/herramientas/buscador-unspsc)
+- **Description:** Commercial, closed-source platform built in Colombia that offers a free UNSPSC segment and family lookup tool for exploring planned purchases and SECOP II tenders using open data.
+- **Category:** Public procurement / Open data — Commercial
+- **Creator:** Jorge Montes
 
 ---
 

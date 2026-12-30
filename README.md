@@ -9,7 +9,7 @@
 [![All Contributors](https://img.shields.io/github/all-contributors/Mteheran/opensource-colombia?color=ee8449&style=flat-square)](#-contribuidores)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
-> 📊 **Totales:** 59 proyectos · 8 categorías
+> 📊 **Totales:** 60 proyectos · 8 categorías
 
 Una muestra del talento colombiano en tecnología, programación y datos abiertos. Todos los proyectos son:
 
@@ -335,6 +335,11 @@ Allí puedes buscar proyectos, filtrar por categoría y descubrir el talento col
 - **Descripción:** Plataforma comercial de despliegue en la nube creada por el equipo de FastAPI para llevar aplicaciones Python a producción con un solo comando. **No es un proyecto de código abierto**, pero es el principal patrocinador de FastAPI y de los demás proyectos open source del equipo, financiando su desarrollo y mantenimiento.
 - **Categoría:** Cloud / Plataforma de despliegue (PaaS) — Comercial
 - **Creador:** Sebastián Ramírez y el equipo de FastAPI
+
+### 🔹 [LicitUp](https://licitup.co/herramientas/buscador-unspsc)
+- **Descripción:** Plataforma comercial de código cerrado creada en Colombia que ofrece un buscador gratuito de segmentos y familias UNSPSC para explorar compras planeadas y procesos de SECOP II a partir de datos abiertos.
+- **Categoría:** Contratación pública / Datos abiertos — Comercial
+- **Creador:** Jorge Montes
 
 ---
 
