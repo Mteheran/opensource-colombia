@@ -51,6 +51,7 @@ window.CATEGORIES = {
     carlosgomez: { name: "Carlos Gomez", github: "carandev", area: "DataGrip, Kotlin" },
     davidcasr: { name: "David Castro", github: "davidcasr", area: "Python, datos abiertos" },
     jorge: { name: "Jorge Jaramillo", github: "jorgejaramillo", area: "SEO, IA" },
+    jorgemontes: { name: "Jorge Montes", github: "jmontesr", area: "Datos abiertos, contratación pública" },
   };
 
   window.PROJECTS = [
@@ -548,6 +549,18 @@ window.CATEGORIES = {
         es: "Plataforma comercial de despliegue en la nube del equipo de FastAPI. No es open source, pero es el principal patrocinador de FastAPI y de los demás proyectos open source del equipo.",
         en: "Commercial cloud deployment platform from the FastAPI team. It is not open source, but it is the main sponsor of FastAPI and the team's other open source projects.",
         pt: "Plataforma comercial de deploy na nuvem da equipe do FastAPI. Não é open source, mas é o principal patrocinador do FastAPI e dos demais projetos open source da equipe.",
+      },
+    },
+    {
+      name: "LicitUp",
+      url: "https://licitup.co/herramientas/buscador-unspsc",
+      category: "services",
+      creator: C.jorgemontes,
+      tags: ["UNSPSC", "SECOP II"],
+      description: {
+        es: "Plataforma comercial de código cerrado creada en Colombia que ofrece un buscador gratuito de segmentos y familias UNSPSC para explorar compras planeadas y procesos de SECOP II a partir de datos abiertos.",
+        en: "Commercial, closed-source platform built in Colombia that offers a free UNSPSC segment and family lookup tool for exploring planned purchases and SECOP II tenders using open data.",
+        pt: "Plataforma comercial de código fechado criada na Colômbia que oferece uma ferramenta gratuita de busca por segmentos e famílias UNSPSC para explorar compras planejadas e processos do SECOP II com base em dados abertos.",
       },
     },
     {
